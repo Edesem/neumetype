@@ -1,6 +1,6 @@
-# NeumeType
+# neumetype
 
-A [Monkeytype](https://monkeytype.com)-style typing drill for Byzantine chant neumes, using the keyboard shortcuts of [Neanes](https://github.com/neanes/neanes).
+A [monkeytype](https://monkeytype.com)-style typing drill for Byzantine chant neumes, using the keyboard shortcuts of [Neanes](https://github.com/neanes/neanes).
 
 **Play it at [neumetype.vercel.app](https://neumetype.vercel.app).** You need a physical keyboard.
 
